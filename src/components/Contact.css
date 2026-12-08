@@ -1,0 +1,227 @@
+.contact-section {
+  padding: 60px 0 100px;
+  background: var(--bg);
+}
+
+.contact-card {
+  position: relative;
+  min-height: 510px;
+  padding: 64px;
+  overflow: hidden;
+  color: white;
+  background: var(--accent-dark);
+  border-radius: 30px;
+}
+
+.contact-content {
+  position: relative;
+  z-index: 2;
+  max-width: 760px;
+}
+
+.contact-content .section-kicker {
+  color: var(--lime);
+}
+
+.contact-content h2 {
+  margin-top: 30px;
+  font-size: clamp(40px, 5.2vw, 64px);
+  font-weight: 580;
+  line-height: 1.25;
+  letter-spacing: -0.05em;
+}
+
+.contact-content > p {
+  max-width: 610px;
+  margin-top: 23px;
+  color: rgba(255, 255, 255, 0.57);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 34px;
+}
+
+.contact-primary {
+  color: var(--accent-dark);
+  background: var(--lime);
+}
+
+.contact-primary:hover {
+  background: #e4ffc0;
+}
+
+.contact-secondary {
+  color: white;
+  background: transparent;
+  border-color: rgba(255, 255, 255, 0.24);
+}
+
+.contact-secondary:hover {
+  background: rgba(255, 255, 255, 0.07);
+  border-color: rgba(255, 255, 255, 0.42);
+}
+
+.contact-email {
+  margin-top: 22px;
+  padding: 0 0 3px;
+  color: rgba(255, 255, 255, 0.45);
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.19);
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.contact-email:hover {
+  color: var(--lime);
+}
+
+.contact-github {
+  position: absolute;
+  right: 43px;
+  bottom: 38px;
+  z-index: 3;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  width: 210px;
+  padding: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 14px;
+  backdrop-filter: blur(8px);
+  transition: background 180ms ease, transform 180ms ease;
+}
+
+.contact-github:hover {
+  background: rgba(255, 255, 255, 0.11);
+  transform: translateY(-3px);
+}
+
+.contact-github > span {
+  grid-column: 1 / -1;
+  margin-bottom: 5px;
+  color: rgba(255, 255, 255, 0.38);
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 8px;
+  letter-spacing: 0.12em;
+}
+
+.contact-github strong {
+  font-size: 13px;
+  font-weight: 550;
+}
+
+.contact-github i {
+  color: var(--lime);
+  font-style: normal;
+}
+
+.contact-orbit {
+  position: absolute;
+  top: -120px;
+  right: -90px;
+  width: 470px;
+  height: 470px;
+  border: 1px solid rgba(215, 249, 157, 0.1);
+  border-radius: 50%;
+}
+
+.contact-orbit::before,
+.contact-orbit::after {
+  content: '';
+  position: absolute;
+  border: 1px solid rgba(215, 249, 157, 0.1);
+  border-radius: 50%;
+}
+
+.contact-orbit::before {
+  inset: 60px;
+}
+
+.contact-orbit::after {
+  inset: 130px;
+  background: rgba(215, 249, 157, 0.025);
+}
+
+.contact-orbit span {
+  position: absolute;
+  width: 9px;
+  height: 9px;
+  background: var(--lime);
+  border-radius: 50%;
+  box-shadow: 0 0 20px rgba(215, 249, 157, 0.55);
+}
+
+.contact-orbit span:nth-child(1) {
+  bottom: 75px;
+  left: 62px;
+}
+
+.contact-orbit span:nth-child(2) {
+  top: 135px;
+  left: 16px;
+  width: 6px;
+  height: 6px;
+}
+
+.contact-orbit span:nth-child(3) {
+  right: 92px;
+  bottom: 100px;
+  width: 5px;
+  height: 5px;
+}
+
+@media (max-width: 760px) {
+  .contact-section {
+    padding: 30px 0 70px;
+  }
+
+  .contact-card {
+    min-height: 0;
+    padding: 42px 30px 30px;
+    border-radius: 24px;
+  }
+
+  .contact-content h2 {
+    font-size: 39px;
+  }
+
+  .contact-github {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    width: 100%;
+    margin-top: 42px;
+  }
+
+  .contact-orbit {
+    top: -170px;
+    right: -220px;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-card {
+    padding: 35px 23px 23px;
+  }
+
+  .contact-content h2 {
+    font-size: 34px;
+  }
+
+  .contact-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .contact-actions .btn {
+    justify-content: space-between;
+    width: 100%;
+  }
+}
