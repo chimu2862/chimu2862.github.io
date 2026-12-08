@@ -25,7 +25,7 @@ export default function Contact() {
             <span />
           </div>
           <div className="contact-content">
-            <span className="section-kicker">03 / LET'S CONNECT</span>
+            <span className="section-kicker">04 / LET'S CONNECT</span>
             <h2>对 AI 也充满好奇？<br />一起聊聊。</h2>
             <p>欢迎交流大模型评测、AI Agent、研究合作，或任何有趣的新想法。</p>
             <div className="contact-actions">

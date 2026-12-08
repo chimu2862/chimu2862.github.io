@@ -1,6 +1,6 @@
 # 翻斗花园胡图图 · AI 个人主页
 
-一个基于 React、Vite 与 TypeScript 的轻量个人主页，主要展示大模型评测、AI Agent 项目与现有成果。
+一个基于 React、Vite 与 TypeScript 的轻量个人主页，主要展示大模型评测、AI Agent 项目、现有成果，以及航线与航班数据分析工具。
 
 公开地址：https://chimu2862.github.io/
 
@@ -26,6 +26,7 @@ npm run build
 - `profile`：昵称、简介、GitHub 与公开邮箱
 - `stats`：AI 相关量化成果
 - `projects`：AI 项目、技术标签与成果
+- `aviationProjects`：航线与航班数据工具介绍
 - `contactInfo`：联系方式
 
 ## 部署到 GitHub Pages

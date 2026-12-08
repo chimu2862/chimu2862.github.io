@@ -5,6 +5,7 @@ import './Navbar.css'
 const navItems = [
   { label: '关于', href: '#about', id: 'about' },
   { label: 'AI 项目', href: '#projects', id: 'projects' },
+  { label: '航线工具', href: '#aviation', id: 'aviation' },
   { label: '联系', href: '#contact', id: 'contact' },
 ]
 

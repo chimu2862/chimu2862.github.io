@@ -63,6 +63,37 @@ export const projects: Project[] = [
   },
 ]
 
+export interface AviationProject {
+  title: string
+  english: string
+  description: string
+  tags: string[]
+}
+
+export const aviationProjects: AviationProject[] = [
+  {
+    title: '航季航线一致性对比',
+    english: 'ROUTE CONSISTENCY',
+    description:
+      '面向航班计划管理的交互式分析网页，支持航季间航线一致性、航班号稳定性与执行率统计，并提供 Excel 数据导入和结果导出。',
+    tags: ['ECharts', 'JavaScript', 'Excel'],
+  },
+  {
+    title: '航班波可视化分析',
+    english: 'FLIGHT BANK',
+    description:
+      '将枢纽机场的航班波峰谷分布与中转衔接情况可视化，辅助观察时刻资源利用和航班波结构，为时刻布局优化提供参考。',
+    tags: ['数据可视化', '航班分析', '交互图表'],
+  },
+  {
+    title: '区域航线自动分析',
+    english: 'REGIONAL NETWORK',
+    description:
+      '基于 Flask 的区域航线分析网页，支持航班数据上传、航线网络指标计算与分析结果整理，减少重复的手工统计工作。',
+    tags: ['Python', 'Flask', '航线网络'],
+  },
+]
+
 export const contactInfo = {
   email: profile.email,
   github: profile.social.github,

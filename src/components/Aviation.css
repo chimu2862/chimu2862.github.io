@@ -1,0 +1,218 @@
+.aviation-section {
+  padding: 120px 0;
+  background: #edf2ea;
+}
+
+.aviation-intro {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 50px;
+  margin-bottom: 48px;
+}
+
+.aviation-intro h2 {
+  flex: 0 0 auto;
+  font-size: clamp(38px, 4.6vw, 56px);
+  font-weight: 620;
+  line-height: 1.2;
+  letter-spacing: -0.05em;
+}
+
+.aviation-intro p {
+  max-width: 500px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.aviation-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.aviation-card {
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid #d4dfd1;
+  border-radius: 22px;
+  transition: transform 220ms ease, background 220ms ease, box-shadow 220ms ease;
+}
+
+.aviation-card:hover {
+  background: white;
+  box-shadow: 0 22px 50px rgba(23, 53, 42, 0.08);
+  transform: translateY(-5px);
+}
+
+.aviation-visual {
+  position: relative;
+  height: 170px;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 78% 22%, rgba(215, 249, 157, 0.7), transparent 28%),
+    linear-gradient(135deg, #e3ebdf, #d5e2d3);
+  border-bottom: 1px solid #d4dfd1;
+}
+
+.aviation-visual::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(rgba(23, 53, 42, 0.055) 1px, transparent 1px), linear-gradient(90deg, rgba(23, 53, 42, 0.055) 1px, transparent 1px);
+  background-size: 32px 32px;
+  mask-image: linear-gradient(to bottom, black, transparent);
+}
+
+.aviation-index,
+.aviation-code {
+  position: absolute;
+  top: 18px;
+  z-index: 1;
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 8px;
+  letter-spacing: 0.12em;
+}
+
+.aviation-index {
+  left: 20px;
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  color: var(--lime);
+  background: var(--accent-dark);
+  border-radius: 8px;
+}
+
+.aviation-code {
+  right: 20px;
+  color: #667a69;
+}
+
+.aviation-visual svg {
+  position: absolute;
+  right: 4%;
+  bottom: 4%;
+  width: 92%;
+  height: auto;
+  overflow: visible;
+}
+
+.aviation-route-shadow {
+  fill: none;
+  stroke: rgba(23, 53, 42, 0.08);
+  stroke-width: 12;
+  stroke-linecap: round;
+}
+
+.aviation-route {
+  fill: none;
+  stroke: var(--accent-dark);
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-dasharray: 5 7;
+}
+
+.aviation-visual circle {
+  fill: var(--accent-dark);
+  stroke: var(--lime);
+  stroke-width: 3;
+}
+
+.aviation-card-body {
+  padding: 25px;
+}
+
+.aviation-card h3 {
+  font-size: 21px;
+  font-weight: 650;
+  letter-spacing: -0.025em;
+}
+
+.aviation-card p {
+  min-height: 100px;
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.85;
+}
+
+.aviation-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 22px;
+  padding-top: 17px;
+  border-top: 1px solid #dce5da;
+}
+
+.aviation-tags span {
+  padding: 4px 9px;
+  color: #43624f;
+  background: #edf3eb;
+  border-radius: 5px;
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 9px;
+}
+
+.aviation-note {
+  margin-top: 24px;
+  color: #7b887d;
+  font-size: 10px;
+  text-align: right;
+}
+
+@media (max-width: 1050px) {
+  .aviation-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .aviation-card {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+  }
+
+  .aviation-card-body p {
+    min-height: 0;
+  }
+
+  .aviation-visual {
+    height: auto;
+    min-height: 230px;
+    border-right: 1px solid #d4dfd1;
+    border-bottom: 0;
+  }
+}
+
+@media (max-width: 760px) {
+  .aviation-section {
+    padding: 82px 0;
+  }
+
+  .aviation-intro {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 18px;
+    margin-bottom: 34px;
+  }
+
+  .aviation-intro h2 {
+    font-size: 38px;
+  }
+
+  .aviation-card {
+    display: block;
+  }
+
+  .aviation-visual {
+    min-height: 160px;
+    border-right: 0;
+    border-bottom: 1px solid #d4dfd1;
+  }
+
+  .aviation-note {
+    text-align: left;
+  }
+}
